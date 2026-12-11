@@ -1,0 +1,49 @@
+{
+  "model_version": "emscad-lr-v1",
+  "trained_at": "2026-12-11T15:20:30+00:00",
+  "evaluation_mode": "eval-only",
+  "dataset": {
+    "name": "EMSCAD (Employment Scam Aegean Dataset)",
+    "rows": 17880,
+    "fraudulent": 866,
+    "legitimate": 17014,
+    "fraud_rate": 0.0484,
+    "period": "2012-2014",
+    "split": {
+      "train": 12516,
+      "validation": 1788,
+      "holdout": 3576
+    }
+  },
+  "threshold": 0.2727,
+  "validation_at_threshold": {
+    "precision": 0.9494,
+    "recall": 0.8621,
+    "f1": 0.9036
+  },
+  "holdout": {
+    "roc_auc": 0.9901,
+    "pr_auc": 0.9309,
+    "precision": 0.9718,
+    "recall": 0.7977,
+    "f1": 0.8762,
+    "brier": 0.013,
+    "confusion": {
+      "tn": 3399,
+      "fp": 4,
+      "fn": 35,
+      "tp": 138
+    }
+  },
+  "bands_on_holdout": {
+    "fraud_high": 0.7977,
+    "fraud_medium_or_high": 0.8728,
+    "legit_high": 0.0026,
+    "legit_medium_or_high": 0.0106
+  },
+  "rules_only_on_holdout": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "false_positive_rate": 0.0015
+  }
+}
