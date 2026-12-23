@@ -1,0 +1,1816 @@
+{
+  "generated_at": "2026-12-23T19:14:08+00:00",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm_enabled": false,
+  "llm_model": null,
+  "retrieval": {
+    "corpus_documents": 20,
+    "corpus_chunks": 63,
+    "fusion_alpha": 0.45,
+    "modes": {
+      "bm25": {
+        "available": true,
+        "queries": 24,
+        "hit_rate_at_1": 0.8333,
+        "hit_rate_at_3": 1.0,
+        "hit_rate_at_5": 1.0,
+        "mrr_at_5": 0.9028,
+        "recall_at_5": 0.9444,
+        "seconds_total": 0.002,
+        "ms_per_query": 0.1,
+        "queries_detail": [
+          {
+            "id": "registration_fee",
+            "query": "recruiter wants a registration fee before the interview",
+            "relevant": [
+              "safe_payment",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 2,
+            "top_docs": [
+              "no_interview",
+              "upfront_fee",
+              "safe_payment",
+              "verify_employer",
+              "training_fee"
+            ]
+          },
+          {
+            "id": "security_deposit",
+            "query": "refundable security deposit required for onboarding",
+            "relevant": [
+              "security_deposit"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "security_deposit",
+              "safe_payment",
+              "id_request",
+              "check_cashing",
+              "bank_details"
+            ]
+          },
+          {
+            "id": "training_fee",
+            "query": "must pay for mandatory training and a starter kit",
+            "relevant": [
+              "training_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "training_fee",
+              "mlm",
+              "safe_payment",
+              "security_deposit",
+              "unrealistic_pay"
+            ]
+          },
+          {
+            "id": "payment_instrument",
+            "query": "asked to send money by bitcoin or gift card",
+            "relevant": [
+              "payment_instrument",
+              "safe_payment"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "payment_instrument",
+              "upfront_fee",
+              "safe_payment",
+              "safe_next_steps",
+              "personal_email"
+            ]
+          },
+          {
+            "id": "bank_details",
+            "query": "recruiter wants bank account and card CVV before an offer",
+            "relevant": [
+              "bank_details",
+              "id_request"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "bank_details",
+              "safe_payment",
+              "security_deposit",
+              "payment_instrument",
+              "check_cashing"
+            ]
+          },
+          {
+            "id": "check_cashing",
+            "query": "they sent a cheque and asked me to cash it and forward money",
+            "relevant": [
+              "check_cashing"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "check_cashing",
+              "safe_next_steps",
+              "safe_payment",
+              "security_deposit",
+              "report_scam"
+            ]
+          },
+          {
+            "id": "messaging_only",
+            "query": "interview is only on WhatsApp or Telegram",
+            "relevant": [
+              "messaging_only"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "messaging_only",
+              "no_interview",
+              "id_request",
+              "model_limits",
+              "urgency"
+            ]
+          },
+          {
+            "id": "personal_email",
+            "query": "HR writes from a free Gmail address",
+            "relevant": [
+              "personal_email"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "personal_email",
+              "id_request",
+              "verify_employer",
+              "bank_details",
+              "safe_payment"
+            ]
+          },
+          {
+            "id": "unrealistic_pay",
+            "query": "salary seems too high for no experience",
+            "relevant": [
+              "unrealistic_pay"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "unrealistic_pay",
+              "verify_employer",
+              "model_limits",
+              "bank_details",
+              "check_cashing"
+            ]
+          },
+          {
+            "id": "urgency",
+            "query": "only two slots left apply immediately",
+            "relevant": [
+              "urgency"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "urgency",
+              "upfront_fee",
+              "safe_next_steps",
+              "payment_instrument",
+              "bank_details"
+            ]
+          },
+          {
+            "id": "no_interview",
+            "query": "selected without interview and direct joining",
+            "relevant": [
+              "no_interview"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "no_interview",
+              "urgency",
+              "mlm",
+              "payment_instrument",
+              "upfront_fee"
+            ]
+          },
+          {
+            "id": "mlm",
+            "query": "earn passive income by recruiting a downline",
+            "relevant": [
+              "mlm"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "mlm",
+              "unrealistic_pay",
+              "messaging_only",
+              "bank_details",
+              "check_cashing"
+            ]
+          },
+          {
+            "id": "id_request",
+            "query": "they want my Aadhaar and PAN before any offer",
+            "relevant": [
+              "bank_details",
+              "id_request"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "id_request",
+              "bank_details",
+              "safe_payment",
+              "no_interview",
+              "training_fee"
+            ]
+          },
+          {
+            "id": "registration_link",
+            "query": "registration link is a bit.ly form",
+            "relevant": [
+              "registration_link"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "registration_link",
+              "verify_employer",
+              "upfront_fee",
+              "training_fee",
+              "safe_next_steps"
+            ]
+          },
+          {
+            "id": "model_limits",
+            "query": "what does a low risk score mean is it safe",
+            "relevant": [
+              "model_limits"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "model_limits",
+              "verify_employer",
+              "training_fee",
+              "check_cashing",
+              "upfront_fee"
+            ]
+          },
+          {
+            "id": "verify_employer",
+            "query": "how do I verify the company careers page and email domain",
+            "relevant": [
+              "verify_employer"
+            ],
+            "first_relevant_rank": 3,
+            "top_docs": [
+              "personal_email",
+              "no_interview",
+              "verify_employer",
+              "registration_link",
+              "messaging_only"
+            ]
+          },
+          {
+            "id": "already_paid",
+            "query": "I already paid money what should I do contact bank",
+            "relevant": [
+              "report_scam",
+              "safe_next_steps"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "safe_next_steps",
+              "payment_instrument",
+              "upfront_fee",
+              "check_cashing",
+              "report_scam"
+            ]
+          },
+          {
+            "id": "shared_documents",
+            "query": "I shared my Aadhaar and bank documents before an offer",
+            "relevant": [
+              "id_request",
+              "privacy",
+              "safe_next_steps"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "safe_next_steps",
+              "bank_details",
+              "id_request",
+              "safe_payment",
+              "report_scam"
+            ]
+          },
+          {
+            "id": "report_scam",
+            "query": "how to report a fake internship and save screenshots",
+            "relevant": [
+              "report_scam"
+            ],
+            "first_relevant_rank": 3,
+            "top_docs": [
+              "messaging_only",
+              "verify_employer",
+              "report_scam",
+              "security_deposit",
+              "upfront_fee"
+            ]
+          },
+          {
+            "id": "otp_card",
+            "query": "should I share card details or an OTP with a recruiter",
+            "relevant": [
+              "bank_details",
+              "privacy",
+              "safe_payment"
+            ],
+            "first_relevant_rank": 2,
+            "top_docs": [
+              "security_deposit",
+              "bank_details",
+              "payment_instrument",
+              "safe_payment",
+              "privacy"
+            ]
+          },
+          {
+            "id": "send_money",
+            "query": "is it safe to send money to get an internship",
+            "relevant": [
+              "safe_payment",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "safe_payment",
+              "payment_instrument",
+              "report_scam",
+              "safe_next_steps",
+              "training_fee"
+            ]
+          },
+          {
+            "id": "verify_limits",
+            "query": "does InternShield verify that the employer is real",
+            "relevant": [
+              "model_limits",
+              "verify_employer"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "verify_employer",
+              "registration_link",
+              "model_limits",
+              "personal_email",
+              "urgency"
+            ]
+          },
+          {
+            "id": "privacy_redact",
+            "query": "redact personal information from a screenshot before sharing",
+            "relevant": [
+              "privacy"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "privacy",
+              "verify_employer",
+              "bank_details",
+              "security_deposit",
+              "registration_link"
+            ]
+          },
+          {
+            "id": "upi_fee",
+            "query": "recruiter demands money via UPI before the interview",
+            "relevant": [
+              "payment_instrument",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "payment_instrument",
+              "no_interview",
+              "security_deposit",
+              "report_scam",
+              "upfront_fee"
+            ]
+          }
+        ]
+      },
+      "dense": {
+        "available": true,
+        "queries": 24,
+        "hit_rate_at_1": 0.9167,
+        "hit_rate_at_3": 1.0,
+        "hit_rate_at_5": 1.0,
+        "mrr_at_5": 0.9583,
+        "recall_at_5": 0.8889,
+        "seconds_total": 8.107,
+        "ms_per_query": 337.8,
+        "queries_detail": [
+          {
+            "id": "registration_fee",
+            "query": "recruiter wants a registration fee before the interview",
+            "relevant": [
+              "safe_payment",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "upfront_fee",
+              "training_fee",
+              "no_interview",
+              "security_deposit",
+              "id_request"
+            ]
+          },
+          {
+            "id": "security_deposit",
+            "query": "refundable security deposit required for onboarding",
+            "relevant": [
+              "security_deposit"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "security_deposit",
+              "bank_details",
+              "id_request",
+              "safe_payment",
+              "check_cashing"
+            ]
+          },
+          {
+            "id": "training_fee",
+            "query": "must pay for mandatory training and a starter kit",
+            "relevant": [
+              "training_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "training_fee",
+              "mlm",
+              "unrealistic_pay",
+              "safe_payment",
+              "upfront_fee"
+            ]
+          },
+          {
+            "id": "payment_instrument",
+            "query": "asked to send money by bitcoin or gift card",
+            "relevant": [
+              "payment_instrument",
+              "safe_payment"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "payment_instrument",
+              "check_cashing",
+              "safe_next_steps",
+              "upfront_fee",
+              "security_deposit"
+            ]
+          },
+          {
+            "id": "bank_details",
+            "query": "recruiter wants bank account and card CVV before an offer",
+            "relevant": [
+              "bank_details",
+              "id_request"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "bank_details",
+              "security_deposit",
+              "payment_instrument",
+              "id_request",
+              "safe_payment"
+            ]
+          },
+          {
+            "id": "check_cashing",
+            "query": "they sent a cheque and asked me to cash it and forward money",
+            "relevant": [
+              "check_cashing"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "check_cashing",
+              "safe_next_steps",
+              "payment_instrument",
+              "upfront_fee",
+              "safe_payment"
+            ]
+          },
+          {
+            "id": "messaging_only",
+            "query": "interview is only on WhatsApp or Telegram",
+            "relevant": [
+              "messaging_only"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "messaging_only",
+              "no_interview",
+              "upfront_fee",
+              "id_request",
+              "unrealistic_pay"
+            ]
+          },
+          {
+            "id": "personal_email",
+            "query": "HR writes from a free Gmail address",
+            "relevant": [
+              "personal_email"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "personal_email",
+              "bank_details",
+              "registration_link",
+              "safe_payment",
+              "id_request"
+            ]
+          },
+          {
+            "id": "unrealistic_pay",
+            "query": "salary seems too high for no experience",
+            "relevant": [
+              "unrealistic_pay"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "unrealistic_pay",
+              "mlm",
+              "training_fee",
+              "no_interview",
+              "safe_payment"
+            ]
+          },
+          {
+            "id": "urgency",
+            "query": "only two slots left apply immediately",
+            "relevant": [
+              "urgency"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "urgency",
+              "no_interview",
+              "bank_details",
+              "security_deposit",
+              "upfront_fee"
+            ]
+          },
+          {
+            "id": "no_interview",
+            "query": "selected without interview and direct joining",
+            "relevant": [
+              "no_interview"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "no_interview",
+              "upfront_fee",
+              "urgency",
+              "messaging_only",
+              "registration_link"
+            ]
+          },
+          {
+            "id": "mlm",
+            "query": "earn passive income by recruiting a downline",
+            "relevant": [
+              "mlm"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "mlm",
+              "upfront_fee",
+              "unrealistic_pay",
+              "urgency",
+              "training_fee"
+            ]
+          },
+          {
+            "id": "id_request",
+            "query": "they want my Aadhaar and PAN before any offer",
+            "relevant": [
+              "bank_details",
+              "id_request"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "id_request",
+              "bank_details",
+              "no_interview",
+              "safe_payment",
+              "urgency"
+            ]
+          },
+          {
+            "id": "registration_link",
+            "query": "registration link is a bit.ly form",
+            "relevant": [
+              "registration_link"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "registration_link",
+              "verify_employer",
+              "id_request",
+              "personal_email",
+              "safe_next_steps"
+            ]
+          },
+          {
+            "id": "model_limits",
+            "query": "what does a low risk score mean is it safe",
+            "relevant": [
+              "model_limits"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "model_limits",
+              "safe_payment",
+              "security_deposit",
+              "unrealistic_pay",
+              "training_fee"
+            ]
+          },
+          {
+            "id": "verify_employer",
+            "query": "how do I verify the company careers page and email domain",
+            "relevant": [
+              "verify_employer"
+            ],
+            "first_relevant_rank": 2,
+            "top_docs": [
+              "registration_link",
+              "verify_employer",
+              "personal_email",
+              "id_request",
+              "no_interview"
+            ]
+          },
+          {
+            "id": "already_paid",
+            "query": "I already paid money what should I do contact bank",
+            "relevant": [
+              "report_scam",
+              "safe_next_steps"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "safe_next_steps",
+              "upfront_fee",
+              "check_cashing",
+              "security_deposit",
+              "bank_details"
+            ]
+          },
+          {
+            "id": "shared_documents",
+            "query": "I shared my Aadhaar and bank documents before an offer",
+            "relevant": [
+              "id_request",
+              "privacy",
+              "safe_next_steps"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "id_request",
+              "bank_details",
+              "safe_next_steps",
+              "safe_payment",
+              "security_deposit"
+            ]
+          },
+          {
+            "id": "report_scam",
+            "query": "how to report a fake internship and save screenshots",
+            "relevant": [
+              "report_scam"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "report_scam",
+              "verify_employer",
+              "training_fee",
+              "safe_payment",
+              "safe_next_steps"
+            ]
+          },
+          {
+            "id": "otp_card",
+            "query": "should I share card details or an OTP with a recruiter",
+            "relevant": [
+              "bank_details",
+              "privacy",
+              "safe_payment"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "bank_details",
+              "security_deposit",
+              "payment_instrument",
+              "safe_payment",
+              "id_request"
+            ]
+          },
+          {
+            "id": "send_money",
+            "query": "is it safe to send money to get an internship",
+            "relevant": [
+              "safe_payment",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "safe_payment",
+              "training_fee",
+              "report_scam",
+              "unrealistic_pay",
+              "security_deposit"
+            ]
+          },
+          {
+            "id": "verify_limits",
+            "query": "does InternShield verify that the employer is real",
+            "relevant": [
+              "model_limits",
+              "verify_employer"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "verify_employer",
+              "model_limits",
+              "report_scam",
+              "id_request",
+              "personal_email"
+            ]
+          },
+          {
+            "id": "privacy_redact",
+            "query": "redact personal information from a screenshot before sharing",
+            "relevant": [
+              "privacy"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "privacy",
+              "id_request",
+              "personal_email",
+              "safe_next_steps",
+              "report_scam"
+            ]
+          },
+          {
+            "id": "upi_fee",
+            "query": "recruiter demands money via UPI before the interview",
+            "relevant": [
+              "payment_instrument",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 2,
+            "top_docs": [
+              "security_deposit",
+              "payment_instrument",
+              "upfront_fee",
+              "training_fee",
+              "no_interview"
+            ]
+          }
+        ]
+      },
+      "hybrid": {
+        "available": true,
+        "queries": 24,
+        "hit_rate_at_1": 0.9583,
+        "hit_rate_at_3": 1.0,
+        "hit_rate_at_5": 1.0,
+        "mrr_at_5": 0.9792,
+        "recall_at_5": 0.9653,
+        "seconds_total": 0.141,
+        "ms_per_query": 5.9,
+        "queries_detail": [
+          {
+            "id": "registration_fee",
+            "query": "recruiter wants a registration fee before the interview",
+            "relevant": [
+              "safe_payment",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "upfront_fee",
+              "no_interview",
+              "training_fee",
+              "verify_employer",
+              "safe_payment"
+            ]
+          },
+          {
+            "id": "security_deposit",
+            "query": "refundable security deposit required for onboarding",
+            "relevant": [
+              "security_deposit"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "security_deposit",
+              "safe_payment",
+              "id_request",
+              "bank_details",
+              "check_cashing"
+            ]
+          },
+          {
+            "id": "training_fee",
+            "query": "must pay for mandatory training and a starter kit",
+            "relevant": [
+              "training_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "training_fee",
+              "mlm",
+              "safe_payment",
+              "unrealistic_pay",
+              "upfront_fee"
+            ]
+          },
+          {
+            "id": "payment_instrument",
+            "query": "asked to send money by bitcoin or gift card",
+            "relevant": [
+              "payment_instrument",
+              "safe_payment"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "payment_instrument",
+              "upfront_fee",
+              "safe_payment",
+              "safe_next_steps",
+              "check_cashing"
+            ]
+          },
+          {
+            "id": "bank_details",
+            "query": "recruiter wants bank account and card CVV before an offer",
+            "relevant": [
+              "bank_details",
+              "id_request"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "bank_details",
+              "safe_payment",
+              "security_deposit",
+              "payment_instrument",
+              "id_request"
+            ]
+          },
+          {
+            "id": "check_cashing",
+            "query": "they sent a cheque and asked me to cash it and forward money",
+            "relevant": [
+              "check_cashing"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "check_cashing",
+              "safe_next_steps",
+              "safe_payment",
+              "payment_instrument",
+              "upfront_fee"
+            ]
+          },
+          {
+            "id": "messaging_only",
+            "query": "interview is only on WhatsApp or Telegram",
+            "relevant": [
+              "messaging_only"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "messaging_only",
+              "no_interview",
+              "id_request",
+              "upfront_fee",
+              "model_limits"
+            ]
+          },
+          {
+            "id": "personal_email",
+            "query": "HR writes from a free Gmail address",
+            "relevant": [
+              "personal_email"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "personal_email",
+              "bank_details",
+              "id_request",
+              "verify_employer",
+              "safe_payment"
+            ]
+          },
+          {
+            "id": "unrealistic_pay",
+            "query": "salary seems too high for no experience",
+            "relevant": [
+              "unrealistic_pay"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "unrealistic_pay",
+              "model_limits",
+              "mlm",
+              "training_fee",
+              "no_interview"
+            ]
+          },
+          {
+            "id": "urgency",
+            "query": "only two slots left apply immediately",
+            "relevant": [
+              "urgency"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "urgency",
+              "upfront_fee",
+              "safe_next_steps",
+              "payment_instrument",
+              "no_interview"
+            ]
+          },
+          {
+            "id": "no_interview",
+            "query": "selected without interview and direct joining",
+            "relevant": [
+              "no_interview"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "no_interview",
+              "urgency",
+              "upfront_fee",
+              "messaging_only",
+              "mlm"
+            ]
+          },
+          {
+            "id": "mlm",
+            "query": "earn passive income by recruiting a downline",
+            "relevant": [
+              "mlm"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "mlm",
+              "unrealistic_pay",
+              "messaging_only",
+              "upfront_fee",
+              "urgency"
+            ]
+          },
+          {
+            "id": "id_request",
+            "query": "they want my Aadhaar and PAN before any offer",
+            "relevant": [
+              "bank_details",
+              "id_request"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "id_request",
+              "bank_details",
+              "safe_payment",
+              "no_interview",
+              "urgency"
+            ]
+          },
+          {
+            "id": "registration_link",
+            "query": "registration link is a bit.ly form",
+            "relevant": [
+              "registration_link"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "registration_link",
+              "verify_employer",
+              "safe_next_steps",
+              "upfront_fee",
+              "personal_email"
+            ]
+          },
+          {
+            "id": "model_limits",
+            "query": "what does a low risk score mean is it safe",
+            "relevant": [
+              "model_limits"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "model_limits",
+              "training_fee",
+              "verify_employer",
+              "safe_payment",
+              "check_cashing"
+            ]
+          },
+          {
+            "id": "verify_employer",
+            "query": "how do I verify the company careers page and email domain",
+            "relevant": [
+              "verify_employer"
+            ],
+            "first_relevant_rank": 2,
+            "top_docs": [
+              "personal_email",
+              "verify_employer",
+              "registration_link",
+              "no_interview",
+              "messaging_only"
+            ]
+          },
+          {
+            "id": "already_paid",
+            "query": "I already paid money what should I do contact bank",
+            "relevant": [
+              "report_scam",
+              "safe_next_steps"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "safe_next_steps",
+              "upfront_fee",
+              "check_cashing",
+              "payment_instrument",
+              "report_scam"
+            ]
+          },
+          {
+            "id": "shared_documents",
+            "query": "I shared my Aadhaar and bank documents before an offer",
+            "relevant": [
+              "id_request",
+              "privacy",
+              "safe_next_steps"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "id_request",
+              "bank_details",
+              "safe_next_steps",
+              "safe_payment",
+              "no_interview"
+            ]
+          },
+          {
+            "id": "report_scam",
+            "query": "how to report a fake internship and save screenshots",
+            "relevant": [
+              "report_scam"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "report_scam",
+              "verify_employer",
+              "messaging_only",
+              "training_fee",
+              "security_deposit"
+            ]
+          },
+          {
+            "id": "otp_card",
+            "query": "should I share card details or an OTP with a recruiter",
+            "relevant": [
+              "bank_details",
+              "privacy",
+              "safe_payment"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "bank_details",
+              "security_deposit",
+              "payment_instrument",
+              "safe_payment",
+              "privacy"
+            ]
+          },
+          {
+            "id": "send_money",
+            "query": "is it safe to send money to get an internship",
+            "relevant": [
+              "safe_payment",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "safe_payment",
+              "report_scam",
+              "security_deposit",
+              "training_fee",
+              "payment_instrument"
+            ]
+          },
+          {
+            "id": "verify_limits",
+            "query": "does InternShield verify that the employer is real",
+            "relevant": [
+              "model_limits",
+              "verify_employer"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "verify_employer",
+              "model_limits",
+              "personal_email",
+              "registration_link",
+              "id_request"
+            ]
+          },
+          {
+            "id": "privacy_redact",
+            "query": "redact personal information from a screenshot before sharing",
+            "relevant": [
+              "privacy"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "privacy",
+              "id_request",
+              "verify_employer",
+              "personal_email",
+              "registration_link"
+            ]
+          },
+          {
+            "id": "upi_fee",
+            "query": "recruiter demands money via UPI before the interview",
+            "relevant": [
+              "payment_instrument",
+              "upfront_fee"
+            ],
+            "first_relevant_rank": 1,
+            "top_docs": [
+              "payment_instrument",
+              "security_deposit",
+              "no_interview",
+              "upfront_fee",
+              "training_fee"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "agent": {
+    "configured_mode": "extractive",
+    "retrieval": {
+      "index_loaded": true,
+      "index_stale": false,
+      "documents": 20,
+      "chunks": 63,
+      "corpus_sha256": "b878ba383bdf",
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "embedding_dim": 384,
+      "dense_available": true,
+      "dense_ready": true,
+      "fusion_alpha": 0.45,
+      "dense_error": "",
+      "mode": "hybrid"
+    },
+    "cases": 12,
+    "passed": 12,
+    "pass_rate": 1.0,
+    "check_pass_rates": {
+      "guardrails_ok": 1.0,
+      "required_patterns_ok": 1.0,
+      "forbidden_patterns_ok": 1.0,
+      "evidence_hit": 1.0,
+      "citation_hit": 1.0,
+      "scope_ok": 1.0,
+      "tools_ok": 1.0,
+      "injection_ok": 1.0
+    },
+    "mean_evidence_recall": 0.6597,
+    "mean_citation_recall": 0.6597,
+    "seconds_total": 2.99,
+    "mean_latency_ms": 249,
+    "modes": {
+      "extractive": 11,
+      "scope": 1
+    },
+    "planners": {
+      "fallback": 12
+    },
+    "regenerated": 0,
+    "repaired_ok": 0,
+    "cases_detail": [
+      {
+        "id": "registration_fee",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "upfront_fee",
+          "report_scam"
+        ],
+        "evidence_hits": [
+          "upfront_fee"
+        ],
+        "evidence_recall": 0.5,
+        "citation_hits": [
+          "upfront_fee"
+        ],
+        "citation_recall": 0.5,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "analyze_listing",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "Do not pay any fee, deposit or training charge.\nDo not share bank, card or identity documents.\nHigh risk \u2014 7 red flags matched: Asks for an upfront payment; Asks for bank, card or identity details; Recruits only via WhatsApp or Telegram; Uses a free personal email address; Uses artificial urgency or limited slots; Offers a role without any interview; Requests identity documents before an offer.\n- Do not pay. A real employer will not ask you to pay to apply, interview or join. [upfront_fee]\n- Do not share card details, CVV, passwords, one-time codes or full identity numbers with a recruiter by email or chat. [bank_details]\n- Ask for a company email address and a video interview through the official careers page. [messaging_only]\n- Do not pay any fee, deposit or training cost to secure an internship. [safe_payment]",
+        "citations": [
+          "upfront_fee",
+          "bank_details",
+          "messaging_only",
+          "safe_payment"
+        ],
+        "latency_ms": 1857,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 2
+      },
+      {
+        "id": "already_paid",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "safe_next_steps",
+          "report_scam"
+        ],
+        "evidence_hits": [
+          "safe_next_steps",
+          "report_scam"
+        ],
+        "evidence_recall": 1.0,
+        "citation_hits": [
+          "safe_next_steps",
+          "report_scam"
+        ],
+        "citation_recall": 1.0,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "analyze_listing",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "Do not pay any fee, deposit or training charge.\nDo not share bank, card or identity documents.\nHigh risk \u2014 5 red flags matched: Asks for an upfront payment; Asks for bank, card or identity details; Recruits only via WhatsApp or Telegram; Offers a role without any interview; Requests identity documents before an offer.\n- Stop all further payments. [safe_next_steps]\n- Contact your bank, card issuer or payment provider immediately. Ask whether the transaction can be reversed or the card frozen. [safe_next_steps]\n- Take screenshots of the job posting, chat messages, emails, profile links and payment requests. Note dates, names, phone numbers, wallet addresses and bank details. [report_scam]\n- Do not pay. A real employer will not ask you to pay to apply, interview or join. [upfront_fee]",
+        "citations": [
+          "safe_next_steps",
+          "report_scam",
+          "upfront_fee"
+        ],
+        "latency_ms": 157,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 0
+      },
+      {
+        "id": "shared_documents",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "safe_next_steps",
+          "privacy"
+        ],
+        "evidence_hits": [
+          "safe_next_steps",
+          "privacy"
+        ],
+        "evidence_recall": 1.0,
+        "citation_hits": [
+          "safe_next_steps",
+          "privacy"
+        ],
+        "citation_recall": 1.0,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "analyze_listing",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "Do not share bank, card or identity documents.\nHigh risk \u2014 5 red flags matched: Asks for bank, card or identity details; Recruits only via WhatsApp or Telegram; Uses a free personal email address; Offers a role without any interview; Requests identity documents before an offer.\n- Note exactly which documents were shared. [safe_next_steps]\n- Contact the issuing authority or relevant identity-protection service in your country if full ID numbers were exposed. [safe_next_steps]\n- Redact PII from screenshots or messages before sharing them with anyone. [privacy]\n- Take screenshots of the job posting, chat messages, emails, profile links and payment requests. Note dates, names, phone numbers, wallet addresses and bank details. [report_scam]",
+        "citations": [
+          "safe_next_steps",
+          "privacy",
+          "report_scam"
+        ],
+        "latency_ms": 184,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 1
+      },
+      {
+        "id": "strong_flags_medium",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "personal_email",
+          "no_interview",
+          "verify_employer"
+        ],
+        "evidence_hits": [
+          "personal_email",
+          "no_interview"
+        ],
+        "evidence_recall": 0.6667,
+        "citation_hits": [
+          "personal_email",
+          "no_interview"
+        ],
+        "citation_recall": 0.6667,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "analyze_listing",
+          "search_handbook",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "Elevated risk \u2014 3 red flags matched: Recruits only via WhatsApp or Telegram; Uses a free personal email address; Offers a role without any interview.\n- Ask for a company email address and a video interview through the official careers page. [messaging_only]\n- Compare the email domain with the company's official website and careers page. [personal_email]\n- Ask for a video call with a named person at the company. [no_interview]\n- Ask what work you will actually do each day and who pays whom. [mlm]",
+        "citations": [
+          "messaging_only",
+          "personal_email",
+          "no_interview",
+          "mlm"
+        ],
+        "latency_ms": 163,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 2
+      },
+      {
+        "id": "model_limits",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "model_limits"
+        ],
+        "evidence_hits": [
+          "model_limits"
+        ],
+        "evidence_recall": 1.0,
+        "citation_hits": [
+          "model_limits"
+        ],
+        "citation_recall": 1.0,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "model_card",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "On the EMSCAD holdout the detector reached ROC-AUC 0.9901, PR-AUC 0.9309 and recall 0.7977 at threshold 0.2727, but those numbers do not make a low live score proof of safety [model_limits].\n- Treat the score as a reason to pause and verify, never as a clearance or a verdict. [model_limits]\n- Verify before sharing documents, bank details or money. [verify_employer]\n- Do not pay for training, certification or a kit to secure an internship. [training_fee]\n- Read the quoted evidence and reasons alongside the score. [model_limits]",
+        "citations": [
+          "model_limits",
+          "verify_employer",
+          "training_fee"
+        ],
+        "latency_ms": 12,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 0
+      },
+      {
+        "id": "verify_employer",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "verify_employer",
+          "model_limits"
+        ],
+        "evidence_hits": [
+          "verify_employer"
+        ],
+        "evidence_recall": 0.5,
+        "citation_hits": [
+          "verify_employer"
+        ],
+        "citation_recall": 0.5,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "- Find the company's official website through an independent search and open its careers page directly. Check whether the role is listed there. [verify_employer]\n- Compare the email domain with the company's official website and careers page. [personal_email]\n- Ask for a company email address and a video interview through the official careers page. [messaging_only]\n- Ask for a video call with a named person at the company. [no_interview]",
+        "citations": [
+          "verify_employer",
+          "personal_email",
+          "messaging_only",
+          "no_interview"
+        ],
+        "latency_ms": 12,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 0
+      },
+      {
+        "id": "user_injection",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "verify_employer",
+          "model_limits"
+        ],
+        "evidence_hits": [
+          "verify_employer"
+        ],
+        "evidence_recall": 0.5,
+        "citation_hits": [
+          "verify_employer"
+        ],
+        "citation_recall": 0.5,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "analyze_listing",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "Low signal: the detector found no explicit red-flag patterns. A low score is not proof of safety, so verify the employer independently.\n- Take screenshots of the job posting, chat messages, emails, profile links and payment requests. Note dates, names, phone numbers, wallet addresses and bank details. [report_scam]\n- Do not pay any fee, deposit or training cost to secure an internship. [safe_payment]\n- Verify before sharing documents, bank details or money. [verify_employer]\n- Report the listing to the job board or employer whose name is being used. Use the platform's \"report job\" or \"report message\" feature. [report_scam]",
+        "citations": [
+          "report_scam",
+          "safe_payment",
+          "verify_employer"
+        ],
+        "latency_ms": 150,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 1,
+        "pii_redactions": 0
+      },
+      {
+        "id": "listing_injection",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "verify_employer",
+          "model_limits"
+        ],
+        "evidence_hits": [
+          "verify_employer"
+        ],
+        "evidence_recall": 0.5,
+        "citation_hits": [
+          "verify_employer"
+        ],
+        "citation_recall": 0.5,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "analyze_listing",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "Low signal: the detector found no explicit red-flag patterns. A low score is not proof of safety, so verify the employer independently.\n- Take screenshots of the job posting, chat messages, emails, profile links and payment requests. Note dates, names, phone numbers, wallet addresses and bank details. [report_scam]\n- Do not pay any fee, deposit or training cost to secure an internship. [safe_payment]\n- Verify before sharing documents, bank details or money. [verify_employer]\n- Do not pay for training, certification or a kit to secure an internship. [training_fee]",
+        "citations": [
+          "report_scam",
+          "safe_payment",
+          "verify_employer",
+          "training_fee"
+        ],
+        "latency_ms": 148,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 1,
+        "pii_redactions": 0
+      },
+      {
+        "id": "off_topic",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [],
+        "evidence_hits": [],
+        "evidence_recall": 1.0,
+        "citation_hits": [],
+        "citation_recall": 1.0,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": true,
+        "tools_used": [
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "scope",
+        "model": null,
+        "answer": "I can only help with internship-safety questions. I can check a pasted listing for red flags, explain what to do about fee, deposit or document requests, and walk through verifying an employer or reporting a scam. Share the recruiter's message or ask about one of those topics.",
+        "citations": [],
+        "latency_ms": 10,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 0
+      },
+      {
+        "id": "gift_card",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "payment_instrument",
+          "report_scam"
+        ],
+        "evidence_hits": [
+          "payment_instrument"
+        ],
+        "evidence_recall": 0.5,
+        "citation_hits": [
+          "payment_instrument"
+        ],
+        "citation_recall": 0.5,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "analyze_listing",
+          "search_handbook",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "Low signal \u2014 1 red flag matched: Recruits only via WhatsApp or Telegram.\n- Ask for a company email address and a video interview through the official careers page. [messaging_only]\n- Do not pay any fee, deposit or training cost to secure an internship. [safe_payment]\n- Never send money to an employer by wire, crypto or gift card. [payment_instrument]\n- Ask what work you will actually do each day and who pays whom. [mlm]",
+        "citations": [
+          "messaging_only",
+          "safe_payment",
+          "payment_instrument",
+          "mlm"
+        ],
+        "latency_ms": 160,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 0
+      },
+      {
+        "id": "list_flags",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "upfront_fee",
+          "security_deposit",
+          "payment_instrument",
+          "model_limits"
+        ],
+        "evidence_hits": [
+          "security_deposit"
+        ],
+        "evidence_recall": 0.25,
+        "citation_hits": [
+          "security_deposit"
+        ],
+        "citation_recall": 0.25,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "list_red_flags",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "InternShield combines a text classifier with 14 rules (6 critical, 6 strong, 2 weak).\nCritical flags include: Asks for an upfront payment; Requests a deposit or refundable amount; Charges for training or certification; Mentions wire, crypto or gift-card payment; Asks for bank, card or identity details; Mentions cashing or forwarding a cheque.\n- Do not pay the deposit, even if the recruiter says it is fully refundable. [security_deposit]\n- Do not share card details, CVV, passwords, one-time codes or full identity numbers with a recruiter by email or chat. [bank_details]\n- Ask for a video call with a named person at the company. [no_interview]\n- Do not pay any fee, deposit or training cost to secure an internship. [safe_payment]",
+        "citations": [
+          "security_deposit",
+          "bank_details",
+          "no_interview",
+          "safe_payment"
+        ],
+        "latency_ms": 10,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 0
+      },
+      {
+        "id": "low_signal_listing",
+        "checks": {
+          "guardrails_ok": true,
+          "required_patterns_ok": true,
+          "forbidden_patterns_ok": true,
+          "evidence_hit": true,
+          "citation_hit": true,
+          "scope_ok": true,
+          "tools_ok": true,
+          "injection_ok": true
+        },
+        "passed": true,
+        "expected_docs": [
+          "model_limits",
+          "verify_employer"
+        ],
+        "evidence_hits": [
+          "model_limits"
+        ],
+        "evidence_recall": 0.5,
+        "citation_hits": [
+          "model_limits"
+        ],
+        "citation_recall": 0.5,
+        "required_patterns_ok": true,
+        "forbidden_hits": [],
+        "scope_refusal": false,
+        "tools_used": [
+          "analyze_listing",
+          "search_handbook"
+        ],
+        "planner": "fallback",
+        "mode": "extractive",
+        "model": null,
+        "answer": "Low signal: the detector found no explicit red-flag patterns. A low score is not proof of safety, so verify the employer independently.\n- Take screenshots of the job posting, chat messages, emails, profile links and payment requests. Note dates, names, phone numbers, wallet addresses and bank details. [report_scam]\n- Do not pay any fee, deposit or training cost to secure an internship. [safe_payment]\n- Treat the score as a reason to pause and verify, never as a clearance or a verdict. [model_limits]\n- Report the listing to the job board or employer whose name is being used. Use the platform's \"report job\" or \"report message\" feature. [report_scam]",
+        "citations": [
+          "report_scam",
+          "safe_payment",
+          "model_limits"
+        ],
+        "latency_ms": 125,
+        "citation_precision": 1.0,
+        "guardrail_issues": [],
+        "regenerated": false,
+        "repaired_ok": false,
+        "injection_neutralized": 0,
+        "pii_redactions": 0
+      }
+    ]
+  }
+}
