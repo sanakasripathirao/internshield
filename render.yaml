@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: internshield-sanakasripathirao
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: INTERNSHIELD_SCHEDULER
+        value: "1"
+      - key: INTERNSHIELD_STARTUP_SYNC
+        value: "1"
