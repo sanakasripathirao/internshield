@@ -444,6 +444,190 @@ function renderManual(out, res) {
   out.append(note);
 }
 
+/* ---------- safety copilot ---------- */
+
+async function loadCopilotStatus() {
+  try {
+    const data = await api("/api/copilot/status");
+    const c = data.copilot;
+    const r = c.retrieval || {};
+    const llm = c.llm || {};
+    $("copilotMode").textContent = c.mode === "llm" ? "local LLM + hybrid RAG" : "extractive RAG";
+    const parts = [
+      `retrieval ${r.mode || "bm25"} · ${r.documents || 0} handbook docs / ${r.chunks || 0} chunks`,
+      c.mode === "llm"
+        ? `LLM ${llm.model_id || "local"} (${llm.loaded ? "loaded" : "loads on first request"})`
+        : "LLM disabled — set INTERNSHIELD_COPILOT_LLM=1 to enable Qwen synthesis",
+      `${(c.tools || []).length} tools`,
+    ];
+    $("copilotStatus").textContent = parts.join(" · ");
+  } catch (e) {
+    $("copilotMode").textContent = "status unavailable";
+  }
+}
+
+function appendCited(parent, text, citeIds) {
+  const re = /\[([a-z][a-z0-9_]*)\]/g;
+  let last = 0;
+  let m;
+  while ((m = re.exec(text))) {
+    if (m.index > last) parent.append(text.slice(last, m.index));
+    if (citeIds.has(m[1])) {
+      const tag = el("span", "citeinline", m[1]);
+      tag.title = "Cited handbook source";
+      parent.append(tag);
+    } else {
+      parent.append(m[0]);
+    }
+    last = re.lastIndex;
+  }
+  if (last < text.length) parent.append(text.slice(last));
+}
+
+function copilotAnswerNode(text, citeIds) {
+  const wrap = el("div", "copilot-answer");
+  let ul = null;
+  (text || "").split(/\n/).forEach((raw) => {
+    const line = raw.trim();
+    if (!line) { ul = null; return; }
+    if (line.startsWith("- ")) {
+      if (!ul) { ul = el("ul"); wrap.append(ul); }
+      const li = el("li");
+      appendCited(li, line.slice(2), citeIds);
+      ul.append(li);
+    } else {
+      ul = null;
+      const p = el("p");
+      appendCited(p, line, citeIds);
+      wrap.append(p);
+    }
+  });
+  return wrap;
+}
+
+function renderCopilot(out, res) {
+  out.replaceChildren();
+  out.classList.add("open");
+  const agent = res.agent || {};
+  const guard = agent.guardrails || {};
+  const a = res.assessment;
+
+  const meta = el("div", "copilot-meta");
+  const modeLabel = agent.mode === "llm" ? "LLM synthesis" : agent.mode === "scope" ? "out of scope" : "extractive RAG";
+  meta.append(el("span", "badge", modeLabel));
+  if (agent.planner) meta.append(el("span", "badge", `planner: ${agent.planner}`));
+  if (a) {
+    meta.append(el("span", `badge ${a.risk_level}`, riskLabel(a.risk_level)));
+    const score = a.ml_score === null ? "no model score" : `${Math.round(a.ml_score * 100)}% model score`;
+    meta.append(el("span", "score-inline", score));
+    const count = (a.indicators || []).length;
+    meta.append(el("span", "score-inline", `${count} red flag${count === 1 ? "" : "s"}`));
+  }
+  if (guard.injection_neutralized) meta.append(el("span", "badge medium", `${guard.injection_neutralized} injection neutralized`));
+  meta.append(el("span", "score-inline", `${agent.retrieval_mode || "bm25"} · ${agent.latency_ms || 0} ms`));
+  out.append(meta);
+
+  if (res.listing_title) {
+    out.append(el("p", "faint", `${res.listing_title}${res.listing_company ? ` · ${res.listing_company}` : ""}`));
+  }
+
+  const cited = new Set((res.citations || []).map((c) => c.id));
+  out.append(copilotAnswerNode(res.answer, cited));
+
+  if (a && a.indicators && a.indicators.length) {
+    out.append(el("div", "copilot-sub", "Detector evidence"));
+    const chips = el("div", "cites");
+    a.indicators.forEach((i) => {
+      const chip = el("span", "cite");
+      chip.append(el("b", null, i.severity === "critical" ? "critical" : i.severity));
+      chip.append(el("span", null, i.label));
+      chip.title = i.why || "";
+      chips.append(chip);
+    });
+    out.append(chips);
+  }
+
+  if (res.citations && res.citations.length) {
+    out.append(el("div", "copilot-sub", "Handbook sources cited"));
+    const chips = el("div", "cites");
+    res.citations.forEach((c) => {
+      const chip = el("span", "cite");
+      chip.append(el("b", null, `[${c.id}]`));
+      chip.append(el("span", null, `${c.title} — ${c.heading}`));
+      if (c.excerpt) chip.title = c.excerpt;
+      chips.append(chip);
+    });
+    out.append(chips);
+  }
+
+  const steps = agent.steps || [];
+  const trace = el("details", "trace");
+  const summary = `Agent trace · ${steps.length} steps · guardrails ${guard.final_ok ? "passed" : "flagged"}`;
+  trace.append(el("summary", null, summary));
+  const ol = el("ol");
+  steps.forEach((s) => {
+    const li = el("li");
+    const code = el("code", null, s.name === "tool" ? `tool:${s.tool || s.name}` : s.name);
+    li.append(code, ` — ${s.detail || s.status || ""} (${s.duration_ms || 0} ms)`);
+    if (s.args && Object.keys(s.args).length) li.append(el("span", "faint", ` args=${JSON.stringify(s.args)}`));
+    ol.append(li);
+  });
+  trace.append(ol);
+  const guardBits = [
+    `citations valid: ${guard.citation_precision === undefined ? "—" : Math.round(guard.citation_precision * 100) + "%"}`,
+    `repaired drafts: ${guard.repaired_ok ? "yes" : "no"}`,
+    `PII redactions: ${guard.pii_redactions || 0}`,
+    `injections neutralized: ${guard.injection_neutralized || 0}`,
+  ];
+  trace.append(el("div", "trace-guard", guardBits.join(" · ")));
+  if (guard.issues && guard.issues.length) trace.append(el("div", "trace-guard", `Open issues: ${guard.issues.join("; ")}`));
+  out.append(trace);
+
+  if (res.disclaimer) out.append(el("p", "copilot-disclaimer", res.disclaimer));
+}
+
+async function runCopilot() {
+  const question = $("copilotQuestion").value.trim();
+  const text = $("copilotText").value.trim();
+  const err = $("copilotErr");
+  const out = $("copilotResult");
+  err.classList.remove("open");
+
+  if (question.length < 3) {
+    err.textContent = "Ask a question with at least 3 characters.";
+    err.classList.add("open");
+    return;
+  }
+  if (text && text.length < 20) {
+    err.textContent = "Paste at least 20 characters, or leave the listing box empty.";
+    err.classList.add("open");
+    return;
+  }
+
+  const btn = $("copilotBtn");
+  btn.disabled = true;
+  btn.textContent = "Thinking…";
+  const status = $("copilotStatus");
+  const previousStatus = status.textContent;
+  status.textContent = "Running detector and handbook tools… a local LLM answer can take up to a minute on CPU.";
+  try {
+    const payload = text ? { question, text } : { question };
+    const res = await api("/api/copilot", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    renderCopilot(out, res);
+  } catch (e) {
+    err.textContent = e.message;
+    err.classList.add("open");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "Ask Copilot";
+    status.textContent = previousStatus;
+  }
+}
+
 /* ---------- sync + polling ---------- */
 
 async function startSync() {
@@ -502,6 +686,21 @@ function debounce(fn, ms) {
 function bind() {
   $("refreshBtn").addEventListener("click", startSync);
   $("analyzeBtn").addEventListener("click", runManual);
+  $("copilotBtn").addEventListener("click", runCopilot);
+  $("copilotQuestion").addEventListener("keydown", (e) => {
+    if (e.key === "Enter") { e.preventDefault(); runCopilot(); }
+  });
+  $("copilotSampleBtn").addEventListener("click", () => {
+    $("copilotQuestion").value = "A recruiter wants a registration fee before the interview. What should I do?";
+    $("copilotText").value =
+      "Congratulations! You have been selected for a data entry internship at Global Tech Solutions. " +
+      "To confirm your seat, pay the registration fee of 1500 rupees within 24 hours. Send your Aadhaar " +
+      "card and bank account details on WhatsApp. Immediate joining, no interview required. " +
+      "Contact hr.globaltech@gmail.com or +91 98765 43210.";
+    $("copilotSampleNote").style.display = "block";
+    $("copilotQuestion").focus();
+    $("copilotQuestion").setSelectionRange(0, 0);
+  });
   $("sampleBtn").addEventListener("click", () => {
     $("manualUrl").value = "";
     $("manualText").value =
@@ -538,5 +737,6 @@ function poll() {
 
 bind();
 loadAll();
+loadCopilotStatus();
 setInterval(poll, 20000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) loadAll(); });

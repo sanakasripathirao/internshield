@@ -1,0 +1,1489 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-12-23T19:09:59+00:00",
+  "corpus_sha256": "b878ba383bdf0b8a7331f4c1adadd6e32a21e362a9e16c4120c76ea2dacdc5c6",
+  "documents": 20,
+  "chunks": [
+    {
+      "id": "bank_details#overview",
+      "doc_id": "bank_details",
+      "title": "Bank, card and financial details",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "A request for bank account details, a routing number, credit-card number, CVV, Social\nSecurity number, Aadhaar, PAN or similar financial identifiers before a signed offer and\nformal payroll setup is a serious warning sign.\n\nThis is a **critical red flag**. InternShield's rule matches phrases such as \"bank account\ndetails\", \"routing number\", \"card details\", \"CVV\", \"SSN\", \"Aadhaar\" or \"PAN card\".",
+      "flags": [
+        "bank_details"
+      ],
+      "related": [
+        "id_request",
+        "privacy",
+        "safe_payment",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "bank",
+        "card",
+        "cvv",
+        "identity",
+        "privacy",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "bank_details#what-to-do",
+      "doc_id": "bank_details",
+      "title": "Bank, card and financial details",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Do not share card details, CVV, passwords, one-time codes or full identity numbers with\n  a recruiter by email or chat.\n- Bank details belong to a verified payroll or HR process after a written offer, not to a\n  selection step.\n- Verify the employer through an official channel using [VERIFY_EMPLOYER].\n- If documents were already shared, read [SAFE_NEXT_STEPS] and consider a credit freeze or\n  identity-monitoring step in your country.",
+      "flags": [
+        "bank_details"
+      ],
+      "related": [
+        "id_request",
+        "privacy",
+        "safe_payment",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "bank",
+        "card",
+        "cvv",
+        "identity",
+        "privacy",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "bank_details#limits",
+      "doc_id": "bank_details",
+      "title": "Bank, card and financial details",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "A company may legitimately collect tax and payroll information after hiring, through a\nsecure HR system. The red flag is the timing and the channel: early, unverified requests\nfor sensitive financial data. See [PRIVACY] and [ID_REQUEST].",
+      "flags": [
+        "bank_details"
+      ],
+      "related": [
+        "id_request",
+        "privacy",
+        "safe_payment",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "bank",
+        "card",
+        "cvv",
+        "identity",
+        "privacy",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "check_cashing#overview",
+      "doc_id": "check_cashing",
+      "title": "Cheque cashing or forwarding requests",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "A cheque-cashing or forwarding scam starts when a \"client\" or \"employer\" sends a cheque\nand asks the candidate to deposit it, keep part of the money and forward the rest, often\nfor \"equipment\" or \"training\". The cheque later bounces and the candidate owes the bank.\n\nThis is a **critical red flag**. InternShield's rule matches phrases such as \"cash the\ncheque\", \"deposit the check\" or \"forward the cheque\".",
+      "flags": [
+        "check_cashing"
+      ],
+      "related": [
+        "payment_instrument",
+        "bank_details",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "cheque",
+        "check",
+        "bank",
+        "payment",
+        "overpayment"
+      ]
+    },
+    {
+      "id": "check_cashing#what-to-do",
+      "doc_id": "check_cashing",
+      "title": "Cheque cashing or forwarding requests",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Do not deposit the cheque or forward any money.\n- Do not send back the difference or pay for equipment from your own account.\n- Keep the cheque, envelope and messages as evidence if you received them.\n- Contact your bank if you already deposited it and report the incident using [REPORT_SCAM].",
+      "flags": [
+        "check_cashing"
+      ],
+      "related": [
+        "payment_instrument",
+        "bank_details",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "cheque",
+        "check",
+        "bank",
+        "payment",
+        "overpayment"
+      ]
+    },
+    {
+      "id": "check_cashing#limits",
+      "doc_id": "check_cashing",
+      "title": "Cheque cashing or forwarding requests",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "Legitimate employers do not route money through a candidate's personal bank account.\nThis pattern is strong evidence of a fraud attempt, but InternShield still labels it as a\nrisk signal, not a legal conclusion. See [SAFE_PAYMENT] and [PAYMENT_INSTRUMENT].",
+      "flags": [
+        "check_cashing"
+      ],
+      "related": [
+        "payment_instrument",
+        "bank_details",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "cheque",
+        "check",
+        "bank",
+        "payment",
+        "overpayment"
+      ]
+    },
+    {
+      "id": "id_request#overview",
+      "doc_id": "id_request",
+      "title": "Identity documents before an offer",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "Requests to send or upload Aadhaar, PAN, a passport, driving licence or other ID proof\nbefore a signed offer are risky. Scams collect these documents for identity theft or\nfraudulent loans. A real employer usually collects tax and payroll information only after\nhiring, through a secure HR system.\n\nThis is a **strong red flag**. InternShield's rule matches phrases such as \"send your\nAadhaar\", \"share your PAN\", \"upload your passport\" or \"send ID proof\".",
+      "flags": [
+        "id_request"
+      ],
+      "related": [
+        "bank_details",
+        "privacy",
+        "safe_payment",
+        "verify_employer"
+      ],
+      "tags": [
+        "aadhaar",
+        "pan",
+        "passport",
+        "id",
+        "privacy",
+        "documents"
+      ]
+    },
+    {
+      "id": "id_request#what-to-do",
+      "doc_id": "id_request",
+      "title": "Identity documents before an offer",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Do not send full ID numbers, scans or selfies with ID documents by email or chat.\n- Ask for the offer letter first and verify the employer using [VERIFY_EMPLOYER].\n- If an HR portal is legitimate, confirm its domain and use it only after a written offer.\n- If you already shared documents, read [SAFE_NEXT_STEPS] and [PRIVACY].",
+      "flags": [
+        "id_request"
+      ],
+      "related": [
+        "bank_details",
+        "privacy",
+        "safe_payment",
+        "verify_employer"
+      ],
+      "tags": [
+        "aadhaar",
+        "pan",
+        "passport",
+        "id",
+        "privacy",
+        "documents"
+      ]
+    },
+    {
+      "id": "id_request#limits",
+      "doc_id": "id_request",
+      "title": "Identity documents before an offer",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "Identity verification is normal at a later onboarding stage. The timing and channel are\nwhat matter. A request before any offer, or over WhatsApp or a free email address, deserves\nextra caution. See [BANK_DETAILS] and [MODEL_LIMITS].",
+      "flags": [
+        "id_request"
+      ],
+      "related": [
+        "bank_details",
+        "privacy",
+        "safe_payment",
+        "verify_employer"
+      ],
+      "tags": [
+        "aadhaar",
+        "pan",
+        "passport",
+        "id",
+        "privacy",
+        "documents"
+      ]
+    },
+    {
+      "id": "messaging_only#overview",
+      "doc_id": "messaging_only",
+      "title": "WhatsApp or Telegram-only recruiting",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "A recruiter who moves the entire hiring process to WhatsApp, Telegram or Signal avoids the\naudit trail and accountability of a company email domain or applicant-tracking system.\nMany legitimate teams use chat for quick scheduling, so the signal is strongest when chat\nis the **only** channel or is used to pressure or pay.\n\nThis is a **strong red flag**, not proof by itself. InternShield's rule matches mentions of\nWhatsApp, Telegram or Signal.",
+      "flags": [
+        "messaging_only"
+      ],
+      "related": [
+        "personal_email",
+        "verify_employer",
+        "model_limits",
+        "report_scam"
+      ],
+      "tags": [
+        "whatsapp",
+        "telegram",
+        "chat",
+        "interview",
+        "verification"
+      ]
+    },
+    {
+      "id": "messaging_only#what-to-do",
+      "doc_id": "messaging_only",
+      "title": "WhatsApp or Telegram-only recruiting",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Ask for a company email address and a video interview through the official careers page.\n- Verify the employer independently using [VERIFY_EMPLOYER].\n- Do not send money or documents through chat.\n- Save the chat messages before blocking the contact; report through [REPORT_SCAM] if the\n  offer is fake or payment is demanded.",
+      "flags": [
+        "messaging_only"
+      ],
+      "related": [
+        "personal_email",
+        "verify_employer",
+        "model_limits",
+        "report_scam"
+      ],
+      "tags": [
+        "whatsapp",
+        "telegram",
+        "chat",
+        "interview",
+        "verification"
+      ]
+    },
+    {
+      "id": "messaging_only#limits",
+      "doc_id": "messaging_only",
+      "title": "WhatsApp or Telegram-only recruiting",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "A legitimate recruiter may use WhatsApp for a quick message. The concern is the lack of an\nofficial channel, pressure to stay in chat, and requests for payment or identity data. See\n[MODEL_LIMITS] for why InternShield treats this as a signal rather than a verdict.",
+      "flags": [
+        "messaging_only"
+      ],
+      "related": [
+        "personal_email",
+        "verify_employer",
+        "model_limits",
+        "report_scam"
+      ],
+      "tags": [
+        "whatsapp",
+        "telegram",
+        "chat",
+        "interview",
+        "verification"
+      ]
+    },
+    {
+      "id": "mlm#overview",
+      "doc_id": "mlm",
+      "title": "Multi-level marketing and referral income",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "Multi-level-marketing (MLM) schemes disguise selling or recruitment as an internship. The\ntell is income that depends on recruiting other people, building a \"downline\" or paying to\nunlock \"passive income\".\n\nThis is a **strong red flag**. InternShield's rule matches phrases such as \"downline\",\n\"network marketing\", \"passive income\" or \"recruit N people\". It does not treat an ordinary\nemployee-referral bonus as MLM unless the income depends on recruiting a network.",
+      "flags": [
+        "mlm"
+      ],
+      "related": [
+        "unrealistic_pay",
+        "upfront_fee",
+        "model_limits"
+      ],
+      "tags": [
+        "mlm",
+        "pyramid",
+        "referral",
+        "downline",
+        "income"
+      ]
+    },
+    {
+      "id": "mlm#what-to-do",
+      "doc_id": "mlm",
+      "title": "Multi-level marketing and referral income",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Ask what work you will actually do each day and who pays whom.\n- Do not pay for a starter kit, course or inventory to begin.\n- Check the company's official registration and reviews independently.\n- Report the listing using [REPORT_SCAM] if it promises income mainly from recruiting others.",
+      "flags": [
+        "mlm"
+      ],
+      "related": [
+        "unrealistic_pay",
+        "upfront_fee",
+        "model_limits"
+      ],
+      "tags": [
+        "mlm",
+        "pyramid",
+        "referral",
+        "downline",
+        "income"
+      ]
+    },
+    {
+      "id": "mlm#limits",
+      "doc_id": "mlm",
+      "title": "Multi-level marketing and referral income",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "The label \"MLM\" is a pattern description, not a legal finding. Some legitimate direct-sales\ncompanies exist, but an internship should teach you a role and pay you for work, not charge\nyou to recruit friends. See [UNREALISTIC_PAY] and [UPFRONT_FEE].",
+      "flags": [
+        "mlm"
+      ],
+      "related": [
+        "unrealistic_pay",
+        "upfront_fee",
+        "model_limits"
+      ],
+      "tags": [
+        "mlm",
+        "pyramid",
+        "referral",
+        "downline",
+        "income"
+      ]
+    },
+    {
+      "id": "model_limits#overview",
+      "doc_id": "model_limits",
+      "title": "What InternShield scores mean \u2014 and what they do not mean",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "InternShield combines a TF-IDF logistic-regression classifier trained on EMSCAD job\npostings with 14 narrow red-flag rules. The model was trained on 17,880 postings and scored\nonce on 3,576 held-out postings: 0.990 ROC-AUC, 0.931 PR-AUC, 97.2% precision and 79.8%\nrecall at the validation-selected threshold. Those numbers describe the EMSCAD holdout, not\nthe live feed.\n\nA risk score is a **screening signal, not proof**. EMSCAD is old and English-only, its 4.8%\nfraud rate is enriched, and live employer boards have a much lower base rate. A low score\ndoes not guarantee safety; a high score does not prove fraud. The rules supply readable\nevidence, while the model catches vocabulary and structure patterns the rules miss.",
+      "flags": [],
+      "related": [
+        "verify_employer",
+        "personal_email",
+        "messaging_only",
+        "urgency",
+        "no_interview"
+      ],
+      "tags": [
+        "score",
+        "model",
+        "limits",
+        "calibration",
+        "base-rate",
+        "proof"
+      ]
+    },
+    {
+      "id": "model_limits#what-to-do",
+      "doc_id": "model_limits",
+      "title": "What InternShield scores mean \u2014 and what they do not mean",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Treat the score as a reason to pause and verify, never as a clearance or a verdict.\n- Read the quoted evidence and reasons alongside the score.\n- Always verify the employer independently using [VERIFY_EMPLOYER].\n- Do not accept an offer or pay money solely because the score is low.",
+      "flags": [],
+      "related": [
+        "verify_employer",
+        "personal_email",
+        "messaging_only",
+        "urgency",
+        "no_interview"
+      ],
+      "tags": [
+        "score",
+        "model",
+        "limits",
+        "calibration",
+        "base-rate",
+        "proof"
+      ]
+    },
+    {
+      "id": "model_limits#limits",
+      "doc_id": "model_limits",
+      "title": "What InternShield scores mean \u2014 and what they do not mean",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "The score is not calibrated to the live feed, and InternShield does not verify employers.\nFor weak signals such as [PERSONAL_EMAIL], [MESSAGING_ONLY], [URGENCY] or [NO_INTERVIEW],\ncontext matters. The tool exists to protect applicants, not to accuse companies.",
+      "flags": [],
+      "related": [
+        "verify_employer",
+        "personal_email",
+        "messaging_only",
+        "urgency",
+        "no_interview"
+      ],
+      "tags": [
+        "score",
+        "model",
+        "limits",
+        "calibration",
+        "base-rate",
+        "proof"
+      ]
+    },
+    {
+      "id": "no_interview#overview",
+      "doc_id": "no_interview",
+      "title": "No-interview or instant offers",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "An offer made with no interview, assessment or conversation is unusual for a real\ninternship. Scams often use \"direct joining\", \"instant offer\" or \"selected without\ninterview\" to move quickly to a fee or document request.\n\nThis is a **strong red flag**. InternShield's rule matches phrases such as \"no interview\",\n\"direct joining\", \"instant offer\", \"instant joining\" or \"selected without interview\".",
+      "flags": [
+        "no_interview"
+      ],
+      "related": [
+        "urgency",
+        "verify_employer",
+        "model_limits",
+        "report_scam"
+      ],
+      "tags": [
+        "interview",
+        "offer",
+        "instant",
+        "selection"
+      ]
+    },
+    {
+      "id": "no_interview#what-to-do",
+      "doc_id": "no_interview",
+      "title": "No-interview or instant offers",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Ask for a video call with a named person at the company.\n- Ask for the offer letter on company letterhead from an official domain.\n- Verify the role on the company's careers page using [VERIFY_EMPLOYER].\n- Do not pay or share sensitive documents to \"confirm\" an instant offer.",
+      "flags": [
+        "no_interview"
+      ],
+      "related": [
+        "urgency",
+        "verify_employer",
+        "model_limits",
+        "report_scam"
+      ],
+      "tags": [
+        "interview",
+        "offer",
+        "instant",
+        "selection"
+      ]
+    },
+    {
+      "id": "no_interview#limits",
+      "doc_id": "no_interview",
+      "title": "No-interview or instant offers",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "Some small companies have informal hiring processes, and a single fast offer is not proof\nof fraud. The risk rises when an instant offer is followed by a fee, deposit or identity\nrequest. See [URGENCY] and [MODEL_LIMITS].",
+      "flags": [
+        "no_interview"
+      ],
+      "related": [
+        "urgency",
+        "verify_employer",
+        "model_limits",
+        "report_scam"
+      ],
+      "tags": [
+        "interview",
+        "offer",
+        "instant",
+        "selection"
+      ]
+    },
+    {
+      "id": "payment_instrument#overview",
+      "doc_id": "payment_instrument",
+      "title": "Wire, crypto and gift-card payment requests",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "Some recruiters ask for money through wire transfer, Western Union, MoneyGram, gift\ncards, bitcoin, USDT or another crypto wallet. These channels are difficult or impossible\nto reverse, which is why fraudsters prefer them.\n\nThis is a **critical red flag**. InternShield's rule matches phrases that connect a payment\nto one of these channels, such as \"send the fee via bitcoin\" or \"gift card code\". It does\nnot flag a legitimate team name that happens to include the word \"crypto\" without a payment\nrequest.",
+      "flags": [
+        "payment_instrument"
+      ],
+      "related": [
+        "upfront_fee",
+        "security_deposit",
+        "safe_payment",
+        "report_scam",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "wire",
+        "crypto",
+        "bitcoin",
+        "usdt",
+        "gift card",
+        "payment"
+      ]
+    },
+    {
+      "id": "payment_instrument#what-to-do",
+      "doc_id": "payment_instrument",
+      "title": "Wire, crypto and gift-card payment requests",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Never send money to an employer by wire, crypto or gift card.\n- Do not share gift-card codes, wallet addresses or transfer receipts with a recruiter.\n- If you already paid, contact your bank or payment provider immediately and explain that\n  the payment was induced by a suspected recruitment scam.\n- Report the incident using [REPORT_SCAM] and follow [SAFE_NEXT_STEPS].",
+      "flags": [
+        "payment_instrument"
+      ],
+      "related": [
+        "upfront_fee",
+        "security_deposit",
+        "safe_payment",
+        "report_scam",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "wire",
+        "crypto",
+        "bitcoin",
+        "usdt",
+        "gift card",
+        "payment"
+      ]
+    },
+    {
+      "id": "payment_instrument#limits",
+      "doc_id": "payment_instrument",
+      "title": "Wire, crypto and gift-card payment requests",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "A single mention of a payment channel is not a complete fraud finding on its own; the\ncontext matters. When the channel is paired with a fee or deposit, treat it as urgent.\nSee [SAFE_PAYMENT] and [UPFRONT_FEE].",
+      "flags": [
+        "payment_instrument"
+      ],
+      "related": [
+        "upfront_fee",
+        "security_deposit",
+        "safe_payment",
+        "report_scam",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "wire",
+        "crypto",
+        "bitcoin",
+        "usdt",
+        "gift card",
+        "payment"
+      ]
+    },
+    {
+      "id": "personal_email#overview",
+      "doc_id": "personal_email",
+      "title": "Free personal email addresses",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "A recruiter using a free Gmail, Yahoo, Hotmail, Outlook, Rediffmail or ProtonMail address\nmay be hiding their real affiliation. Real employers usually write from a company domain,\nbut small companies and early-stage founders sometimes use personal email too.\n\nThis is a **strong red flag**, not proof. InternShield's rule matches free email domains and\nrecords the matched address. Manual checks are stored only as a hash, host and assessment.",
+      "flags": [
+        "personal_email"
+      ],
+      "related": [
+        "messaging_only",
+        "verify_employer",
+        "model_limits",
+        "privacy"
+      ],
+      "tags": [
+        "email",
+        "gmail",
+        "domain",
+        "verification"
+      ]
+    },
+    {
+      "id": "personal_email#what-to-do",
+      "doc_id": "personal_email",
+      "title": "Free personal email addresses",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Compare the email domain with the company's official website and careers page.\n- Ask the recruiter to send from a company address or to schedule a call through the\n  official careers portal.\n- Search the company's domain independently; do not rely only on a link in the message.\n- Never send money, bank details or identity documents to a free email address.",
+      "flags": [
+        "personal_email"
+      ],
+      "related": [
+        "messaging_only",
+        "verify_employer",
+        "model_limits",
+        "privacy"
+      ],
+      "tags": [
+        "email",
+        "gmail",
+        "domain",
+        "verification"
+      ]
+    },
+    {
+      "id": "personal_email#limits",
+      "doc_id": "personal_email",
+      "title": "Free personal email addresses",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "A Gmail address does **not** prove the job is fake, and a company domain is not a guarantee\nby itself. Use [VERIFY_EMPLOYER] to check the employer through independent channels. See\n[MODEL_LIMITS] for the difference between a signal and proof.",
+      "flags": [
+        "personal_email"
+      ],
+      "related": [
+        "messaging_only",
+        "verify_employer",
+        "model_limits",
+        "privacy"
+      ],
+      "tags": [
+        "email",
+        "gmail",
+        "domain",
+        "verification"
+      ]
+    },
+    {
+      "id": "privacy#overview",
+      "doc_id": "privacy",
+      "title": "Privacy and data minimisation",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "You do not need to hand over more personal data than the task requires. For a manual\nlisting check, remove or mask emails, phone numbers, ID numbers and bank details before\npasting text. InternShield's Copilot redacts common PII before sending text to the language\nmodel, and manual checks are stored only as a hash, host and assessment.",
+      "flags": [],
+      "related": [
+        "bank_details",
+        "id_request",
+        "report_scam",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "privacy",
+        "pii",
+        "redaction",
+        "data",
+        "hash"
+      ]
+    },
+    {
+      "id": "privacy#what-to-do",
+      "doc_id": "privacy",
+      "title": "Privacy and data minimisation",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Redact PII from screenshots or messages before sharing them with anyone.\n- Never paste passwords, one-time codes, card numbers or full bank details into a chat or\n  a listing checker.\n- Prefer official application channels and check the destination domain before uploading\n  documents.\n- Share evidence only with people or authorities who need it to help you.",
+      "flags": [],
+      "related": [
+        "bank_details",
+        "id_request",
+        "report_scam",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "privacy",
+        "pii",
+        "redaction",
+        "data",
+        "hash"
+      ]
+    },
+    {
+      "id": "privacy#limits",
+      "doc_id": "privacy",
+      "title": "Privacy and data minimisation",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "Automated redaction is best-effort and cannot catch every sensitive detail. Remove obvious\nPII yourself before using any tool. See [BANK_DETAILS], [ID_REQUEST] and [REPORT_SCAM].",
+      "flags": [],
+      "related": [
+        "bank_details",
+        "id_request",
+        "report_scam",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "privacy",
+        "pii",
+        "redaction",
+        "data",
+        "hash"
+      ]
+    },
+    {
+      "id": "registration_link#overview",
+      "doc_id": "registration_link",
+      "title": "Shortened or third-party registration links",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "Shortened links (bit.ly, tinyurl, t.co) and throwaway forms (forms.gle, linktr.ee) hide the\nreal destination and can collect your details or route you to a payment page. A\nregistration link is not automatically fraudulent, but it removes a key way to verify the\nemployer.\n\nThis is a **weak red flag**. InternShield's rule matches phrases such as \"register here\" or\n\"registration now\" followed by a shortened or third-party link.",
+      "flags": [
+        "registration_link"
+      ],
+      "related": [
+        "personal_email",
+        "verify_employer",
+        "privacy",
+        "upfront_fee"
+      ],
+      "tags": [
+        "link",
+        "url",
+        "bit.ly",
+        "forms",
+        "registration"
+      ]
+    },
+    {
+      "id": "registration_link#what-to-do",
+      "doc_id": "registration_link",
+      "title": "Shortened or third-party registration links",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Expand the link or check the destination domain before entering any information.\n- Prefer the company's official careers page found through an independent search.\n- Do not enter passwords, bank details or ID numbers on a form reachable from a chat link.\n- Verify the employer using [VERIFY_EMPLOYER] and read [PRIVACY].",
+      "flags": [
+        "registration_link"
+      ],
+      "related": [
+        "personal_email",
+        "verify_employer",
+        "privacy",
+        "upfront_fee"
+      ],
+      "tags": [
+        "link",
+        "url",
+        "bit.ly",
+        "forms",
+        "registration"
+      ]
+    },
+    {
+      "id": "registration_link#limits",
+      "doc_id": "registration_link",
+      "title": "Shortened or third-party registration links",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "A weak link signal alone does not prove fraud; many real teams use form tools. It becomes\nmore serious when the form asks for money or sensitive documents. See [PERSONAL_EMAIL] and\n[MODEL_LIMITS].",
+      "flags": [
+        "registration_link"
+      ],
+      "related": [
+        "personal_email",
+        "verify_employer",
+        "privacy",
+        "upfront_fee"
+      ],
+      "tags": [
+        "link",
+        "url",
+        "bit.ly",
+        "forms",
+        "registration"
+      ]
+    },
+    {
+      "id": "report_scam#overview",
+      "doc_id": "report_scam",
+      "title": "How to report a suspicious internship and preserve evidence",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "Reporting helps you recover money, protects other students and creates a record if the\nrecruiter contacts you again. Preserve evidence before you block or delete anything.",
+      "flags": [],
+      "related": [
+        "safe_next_steps",
+        "privacy",
+        "payment_instrument",
+        "upfront_fee"
+      ],
+      "tags": [
+        "report",
+        "evidence",
+        "cybercrime",
+        "job board",
+        "bank"
+      ]
+    },
+    {
+      "id": "report_scam#what-to-do",
+      "doc_id": "report_scam",
+      "title": "How to report a suspicious internship and preserve evidence",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "1. Take screenshots of the job posting, chat messages, emails, profile links and payment\n   requests. Note dates, names, phone numbers, wallet addresses and bank details.\n2. Report the listing to the job board or employer whose name is being used. Use the\n   platform's \"report job\" or \"report message\" feature.\n3. Tell your university placement cell or a trusted mentor so other students can be warned.\n4. If money was transferred or identity documents were shared, contact your bank and the\n   appropriate cybercrime or consumer-protection portal in your country promptly.\n5. Do not send more money, \"recovery fees\" or documents to anyone who promises to recover\n   a previous payment.",
+      "flags": [],
+      "related": [
+        "safe_next_steps",
+        "privacy",
+        "payment_instrument",
+        "upfront_fee"
+      ],
+      "tags": [
+        "report",
+        "evidence",
+        "cybercrime",
+        "job board",
+        "bank"
+      ]
+    },
+    {
+      "id": "report_scam#limits",
+      "doc_id": "report_scam",
+      "title": "How to report a suspicious internship and preserve evidence",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "InternShield cannot investigate or take down a listing, and it does not store your manual\ncheck raw. It can show the evidence and guide your next step. See [SAFE_NEXT_STEPS] and\n[PRIVACY].",
+      "flags": [],
+      "related": [
+        "safe_next_steps",
+        "privacy",
+        "payment_instrument",
+        "upfront_fee"
+      ],
+      "tags": [
+        "report",
+        "evidence",
+        "cybercrime",
+        "job board",
+        "bank"
+      ]
+    },
+    {
+      "id": "safe_next_steps#overview",
+      "doc_id": "safe_next_steps",
+      "title": "What to do next if you already paid or shared documents",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "If you have already sent money or documents, act quickly and do not send more. A second\n\"recovery fee\" is a common follow-up scam.",
+      "flags": [],
+      "related": [
+        "report_scam",
+        "safe_payment",
+        "verify_employer",
+        "model_limits"
+      ],
+      "tags": [
+        "next steps",
+        "bank",
+        "documents",
+        "recovery",
+        "evidence"
+      ]
+    },
+    {
+      "id": "safe_next_steps#if-you-paid-money",
+      "doc_id": "safe_next_steps",
+      "title": "What to do next if you already paid or shared documents",
+      "heading": "If you paid money",
+      "ordinal": 1,
+      "text": "- Stop all further payments.\n- Contact your bank, card issuer or payment provider immediately. Ask whether the\n  transaction can be reversed or the card frozen.\n- Keep receipts, transaction IDs, wallet addresses and messages.",
+      "flags": [],
+      "related": [
+        "report_scam",
+        "safe_payment",
+        "verify_employer",
+        "model_limits"
+      ],
+      "tags": [
+        "next steps",
+        "bank",
+        "documents",
+        "recovery",
+        "evidence"
+      ]
+    },
+    {
+      "id": "safe_next_steps#if-you-shared-documents",
+      "doc_id": "safe_next_steps",
+      "title": "What to do next if you already paid or shared documents",
+      "heading": "If you shared documents",
+      "ordinal": 2,
+      "text": "- Note exactly which documents were shared.\n- Contact the issuing authority or relevant identity-protection service in your country\n  if full ID numbers were exposed.\n- Watch for unexpected credit inquiries, password-reset emails or job offers that ask for\n  more documents.",
+      "flags": [],
+      "related": [
+        "report_scam",
+        "safe_payment",
+        "verify_employer",
+        "model_limits"
+      ],
+      "tags": [
+        "next steps",
+        "bank",
+        "documents",
+        "recovery",
+        "evidence"
+      ]
+    },
+    {
+      "id": "safe_next_steps#if-you-only-received-a-suspicious-message",
+      "doc_id": "safe_next_steps",
+      "title": "What to do next if you already paid or shared documents",
+      "heading": "If you only received a suspicious message",
+      "ordinal": 3,
+      "text": "- Do not pay, share documents or click shortened links.\n- Verify the employer independently using [VERIFY_EMPLOYER].\n- Report the listing using [REPORT_SCAM] and warn your placement cell or friends.",
+      "flags": [],
+      "related": [
+        "report_scam",
+        "safe_payment",
+        "verify_employer",
+        "model_limits"
+      ],
+      "tags": [
+        "next steps",
+        "bank",
+        "documents",
+        "recovery",
+        "evidence"
+      ]
+    },
+    {
+      "id": "safe_next_steps#limits",
+      "doc_id": "safe_next_steps",
+      "title": "What to do next if you already paid or shared documents",
+      "heading": "Limits",
+      "ordinal": 4,
+      "text": "InternShield cannot recover money or remove content. These steps are general safety\nguidance, not legal or financial advice; local procedures vary by country.",
+      "flags": [],
+      "related": [
+        "report_scam",
+        "safe_payment",
+        "verify_employer",
+        "model_limits"
+      ],
+      "tags": [
+        "next steps",
+        "bank",
+        "documents",
+        "recovery",
+        "evidence"
+      ]
+    },
+    {
+      "id": "safe_payment#overview",
+      "doc_id": "safe_payment",
+      "title": "Safe payment and document practices",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "The simplest rule for internship safety: **never pay to get or keep a job**. A legitimate\nemployer pays you; it does not ask you to pay a registration fee, deposit, training fee or\nequipment charge.",
+      "flags": [],
+      "related": [
+        "upfront_fee",
+        "security_deposit",
+        "training_fee",
+        "bank_details",
+        "id_request",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "payment",
+        "documents",
+        "bank",
+        "identity",
+        "safety"
+      ]
+    },
+    {
+      "id": "safe_payment#what-to-do",
+      "doc_id": "safe_payment",
+      "title": "Safe payment and document practices",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Do not pay any fee, deposit or training cost to secure an internship.\n- Do not send money by wire transfer, crypto, gift card or cheque forwarding. These\n  channels are hard to reverse; see [PAYMENT_INSTRUMENT] and [CHECK_CASHING].\n- Do not share card numbers, CVV, passwords, one-time codes or full bank details.\n- Do not send Aadhaar, PAN, passport or other ID scans before a written offer and a\n  verified onboarding channel; see [ID_REQUEST] and [BANK_DETAILS].\n- Use a separate email address for job applications and keep your main accounts private.",
+      "flags": [],
+      "related": [
+        "upfront_fee",
+        "security_deposit",
+        "training_fee",
+        "bank_details",
+        "id_request",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "payment",
+        "documents",
+        "bank",
+        "identity",
+        "safety"
+      ]
+    },
+    {
+      "id": "safe_payment#limits",
+      "doc_id": "safe_payment",
+      "title": "Safe payment and document practices",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "After a verified written offer, a legitimate employer will need tax and payroll details\nthrough a secure HR system. Timing, domain and channel are the signals that separate normal\nonboarding from a scam. If money or documents have already been sent, read\n[SAFE_NEXT_STEPS] and [REPORT_SCAM].",
+      "flags": [],
+      "related": [
+        "upfront_fee",
+        "security_deposit",
+        "training_fee",
+        "bank_details",
+        "id_request",
+        "safe_next_steps"
+      ],
+      "tags": [
+        "payment",
+        "documents",
+        "bank",
+        "identity",
+        "safety"
+      ]
+    },
+    {
+      "id": "security_deposit#overview",
+      "doc_id": "security_deposit",
+      "title": "Security or refundable deposits",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "A security deposit is money a recruiter asks a candidate to pay as a \"refundable\" or\n\"caution\" deposit for onboarding, equipment, training or placement. The promise that the\nmoney will be returned is part of the pitch; the payment itself is the red flag.\n\nThis is a **critical red flag**. InternShield's rule matches phrases such as \"security\ndeposit\", \"refundable deposit\" or \"deposit amount\". Legitimate internships do not require\ncandidates to deposit money with an employer.",
+      "flags": [
+        "security_deposit"
+      ],
+      "related": [
+        "upfront_fee",
+        "payment_instrument",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "deposit",
+        "fee",
+        "payment",
+        "refundable"
+      ]
+    },
+    {
+      "id": "security_deposit#what-to-do",
+      "doc_id": "security_deposit",
+      "title": "Security or refundable deposits",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Do not pay the deposit, even if the recruiter says it is fully refundable.\n- Do not share bank details, card details or identity documents to \"set up\" a refund.\n- Keep screenshots of the request, the recruiter's email address and the job link.\n- Report the request through [REPORT_SCAM] and talk to your bank if money has moved.",
+      "flags": [
+        "security_deposit"
+      ],
+      "related": [
+        "upfront_fee",
+        "payment_instrument",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "deposit",
+        "fee",
+        "payment",
+        "refundable"
+      ]
+    },
+    {
+      "id": "security_deposit#limits",
+      "doc_id": "security_deposit",
+      "title": "Security or refundable deposits",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "A request for a deposit is a strong scam indicator, not proof by itself. If the recruiter\nalso asks for an unusual payment channel, read [PAYMENT_INSTRUMENT]. For safer next steps,\nread [SAFE_PAYMENT] and [SAFE_NEXT_STEPS].",
+      "flags": [
+        "security_deposit"
+      ],
+      "related": [
+        "upfront_fee",
+        "payment_instrument",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "deposit",
+        "fee",
+        "payment",
+        "refundable"
+      ]
+    },
+    {
+      "id": "training_fee#overview",
+      "doc_id": "training_fee",
+      "title": "Training, certification or kit fees",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "A training fee is a charge for mandatory training, certification, course materials,\nequipment or a starter kit that the candidate must pay before or after selection. Some\nscams frame this as a \"mandatory certification\" or \"onboarding kit\" so it looks different\nfrom a registration fee.\n\nThis is a **critical red flag**. Employers normally fund the training and equipment they\nrequire. InternShield's rule matches phrases such as \"training fee\", \"certification charge\"\nor \"pay for the training\".",
+      "flags": [
+        "training_fee"
+      ],
+      "related": [
+        "upfront_fee",
+        "safe_payment",
+        "verify_employer",
+        "report_scam"
+      ],
+      "tags": [
+        "training",
+        "certification",
+        "kit",
+        "fee",
+        "payment"
+      ]
+    },
+    {
+      "id": "training_fee#what-to-do",
+      "doc_id": "training_fee",
+      "title": "Training, certification or kit fees",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Do not pay for training, certification or a kit to secure an internship.\n- Ask the employer to confirm in writing whether the cost is reimbursed; do not rely on a\n  verbal promise or a chat message.\n- Compare the request with the company's official careers page using [VERIFY_EMPLOYER].\n- Preserve the message and report it using [REPORT_SCAM] if the demand continues.",
+      "flags": [
+        "training_fee"
+      ],
+      "related": [
+        "upfront_fee",
+        "safe_payment",
+        "verify_employer",
+        "report_scam"
+      ],
+      "tags": [
+        "training",
+        "certification",
+        "kit",
+        "fee",
+        "payment"
+      ]
+    },
+    {
+      "id": "training_fee#limits",
+      "doc_id": "training_fee",
+      "title": "Training, certification or kit fees",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "A legitimate course you choose to take on your own is different from a fee demanded as a\ncondition of a job or internship. The risk comes from the link between payment and the\noffer. See [UPFRONT_FEE] and [SAFE_PAYMENT] for related guidance.",
+      "flags": [
+        "training_fee"
+      ],
+      "related": [
+        "upfront_fee",
+        "safe_payment",
+        "verify_employer",
+        "report_scam"
+      ],
+      "tags": [
+        "training",
+        "certification",
+        "kit",
+        "fee",
+        "payment"
+      ]
+    },
+    {
+      "id": "unrealistic_pay#overview",
+      "doc_id": "unrealistic_pay",
+      "title": "Unrealistic pay for no experience",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "Promises of unusually high pay for no experience, such as a large daily or weekly income\nfor simple work, are a common lure. The inflated number creates urgency and makes a later\n\"small fee\" feel easier to justify.\n\nThis is a **strong red flag**. InternShield's rule matches phrases that connect \"no\nexperience\", \"fresher\" or \"any graduate\" with a high advertised income, or very high daily\nor weekly earnings.",
+      "flags": [
+        "unrealistic_pay"
+      ],
+      "related": [
+        "upfront_fee",
+        "mlm",
+        "verify_employer",
+        "model_limits"
+      ],
+      "tags": [
+        "salary",
+        "pay",
+        "fresher",
+        "income",
+        "unrealistic"
+      ]
+    },
+    {
+      "id": "unrealistic_pay#what-to-do",
+      "doc_id": "unrealistic_pay",
+      "title": "Unrealistic pay for no experience",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Compare the stipend with public internship benchmarks for your city and role.\n- Ask for the written offer, pay structure, fixed stipend and any variable component.\n- Check the employer independently using [VERIFY_EMPLOYER]; do not accept a chat message\n  as proof of pay.\n- Do not pay any fee to unlock \"high-paying\" work.",
+      "flags": [
+        "unrealistic_pay"
+      ],
+      "related": [
+        "upfront_fee",
+        "mlm",
+        "verify_employer",
+        "model_limits"
+      ],
+      "tags": [
+        "salary",
+        "pay",
+        "fresher",
+        "income",
+        "unrealistic"
+      ]
+    },
+    {
+      "id": "unrealistic_pay#limits",
+      "doc_id": "unrealistic_pay",
+      "title": "Unrealistic pay for no experience",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "Pay alone does not establish fraud, and some legitimate sales or performance roles offer\nhigh upside. The combination of unrealistic pay, no experience and a fee request is much\nmore concerning. See [UPFRONT_FEE], [MLM] and [MODEL_LIMITS].",
+      "flags": [
+        "unrealistic_pay"
+      ],
+      "related": [
+        "upfront_fee",
+        "mlm",
+        "verify_employer",
+        "model_limits"
+      ],
+      "tags": [
+        "salary",
+        "pay",
+        "fresher",
+        "income",
+        "unrealistic"
+      ]
+    },
+    {
+      "id": "upfront_fee#overview",
+      "doc_id": "upfront_fee",
+      "title": "Upfront, registration or processing fees",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "An upfront fee is any request to pay a registration, application, processing, joining,\nonboarding, placement, verification, documentation or administration charge before or\nduring hiring. Legitimate employers pay candidates for work; they do not charge candidates\nfor the chance to work.\n\nThis is a **critical red flag**. InternShield's rule matches phrases such as \"registration\nfee\", \"processing charge\" or \"pay a fee to confirm your seat\" while excluding explicit\nnegations such as \"we never ask you to pay a fee\".",
+      "flags": [
+        "upfront_fee"
+      ],
+      "related": [
+        "security_deposit",
+        "training_fee",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "fee",
+        "registration",
+        "payment",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "upfront_fee#what-to-do",
+      "doc_id": "upfront_fee",
+      "title": "Upfront, registration or processing fees",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Do not pay. A real employer will not ask you to pay to apply, interview or join.\n- Do not send money by wire transfer, crypto, gift card or any irreversible channel.\n- Save the message and the payment request as evidence.\n- Report the message to the job board, your university placement cell and the appropriate\n  cybercrime or consumer-protection authority in your country.",
+      "flags": [
+        "upfront_fee"
+      ],
+      "related": [
+        "security_deposit",
+        "training_fee",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "fee",
+        "registration",
+        "payment",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "upfront_fee#limits",
+      "doc_id": "upfront_fee",
+      "title": "Upfront, registration or processing fees",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "A payment demand is strong evidence of a scam pattern, but InternShield still presents it\nas a risk signal rather than a legal verdict. If you already paid, stop further payments,\ncontact your bank immediately and follow the reporting steps in [SAFE_NEXT_STEPS] and\n[REPORT_SCAM].",
+      "flags": [
+        "upfront_fee"
+      ],
+      "related": [
+        "security_deposit",
+        "training_fee",
+        "safe_payment",
+        "report_scam"
+      ],
+      "tags": [
+        "fee",
+        "registration",
+        "payment",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "urgency#overview",
+      "doc_id": "urgency",
+      "title": "Artificial urgency and limited slots",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "Urgency language such as \"only two slots left\", \"apply today\" or \"immediate joining\" is\ndesigned to make you decide before you verify the employer. It is a pressure tactic, not a\nhiring requirement.\n\nThis is a **weak red flag**. InternShield's rule matches phrases such as \"limited slots\",\n\"only three seats\", \"apply immediately\", \"immediate joining\" or \"hurry\". A weak signal\nshould carry little weight on its own.",
+      "flags": [
+        "urgency"
+      ],
+      "related": [
+        "model_limits",
+        "no_interview",
+        "verify_employer"
+      ],
+      "tags": [
+        "urgency",
+        "pressure",
+        "deadline",
+        "slots"
+      ]
+    },
+    {
+      "id": "urgency#what-to-do",
+      "doc_id": "urgency",
+      "title": "Artificial urgency and limited slots",
+      "heading": "What to do",
+      "ordinal": 1,
+      "text": "- Slow down. A legitimate employer can wait while you verify the role.\n- Ask for the offer and timeline in writing.\n- Verify the employer using [VERIFY_EMPLOYER]; never let a deadline push you into paying.\n- Treat urgency paired with a fee or document request as a serious warning.",
+      "flags": [
+        "urgency"
+      ],
+      "related": [
+        "model_limits",
+        "no_interview",
+        "verify_employer"
+      ],
+      "tags": [
+        "urgency",
+        "pressure",
+        "deadline",
+        "slots"
+      ]
+    },
+    {
+      "id": "urgency#limits",
+      "doc_id": "urgency",
+      "title": "Artificial urgency and limited slots",
+      "heading": "Limits",
+      "ordinal": 2,
+      "text": "Urgency alone does **not** prove fraud. Many real postings use deadlines. The signal matters\nbecause it reduces the time available for verification and is often paired with other red\nflags. See [NO_INTERVIEW] and [MODEL_LIMITS].",
+      "flags": [
+        "urgency"
+      ],
+      "related": [
+        "model_limits",
+        "no_interview",
+        "verify_employer"
+      ],
+      "tags": [
+        "urgency",
+        "pressure",
+        "deadline",
+        "slots"
+      ]
+    },
+    {
+      "id": "verify_employer#overview",
+      "doc_id": "verify_employer",
+      "title": "How to verify an employer and a listing",
+      "heading": "Overview",
+      "ordinal": 0,
+      "text": "Independent verification is the best defence against a fake internship. Do not rely only on\nthe message, the shortened link or the person who contacted you.",
+      "flags": [],
+      "related": [
+        "safe_next_steps",
+        "personal_email",
+        "messaging_only",
+        "registration_link",
+        "model_limits"
+      ],
+      "tags": [
+        "verify",
+        "employer",
+        "domain",
+        "careers",
+        "interview"
+      ]
+    },
+    {
+      "id": "verify_employer#a-practical-checklist",
+      "doc_id": "verify_employer",
+      "title": "How to verify an employer and a listing",
+      "heading": "A practical checklist",
+      "ordinal": 1,
+      "text": "1. Find the company's official website through an independent search and open its careers\n   page directly. Check whether the role is listed there.\n2. Check that the recruiter's email domain matches the company's official domain. A free\n   email such as Gmail is a warning sign, not proof by itself; see [PERSONAL_EMAIL].\n3. Look for a named interviewer and a video call. Ask for the offer letter from an official\n   domain; see [NO_INTERVIEW].\n4. Search the company's registration details, reviews and past employee experiences in\n   your country.\n5. Ask a specific question about the team, tools or work. A real hiring manager can answer;\n   a scammer often deflects or creates urgency.",
+      "flags": [],
+      "related": [
+        "safe_next_steps",
+        "personal_email",
+        "messaging_only",
+        "registration_link",
+        "model_limits"
+      ],
+      "tags": [
+        "verify",
+        "employer",
+        "domain",
+        "careers",
+        "interview"
+      ]
+    },
+    {
+      "id": "verify_employer#what-to-do",
+      "doc_id": "verify_employer",
+      "title": "How to verify an employer and a listing",
+      "heading": "What to do",
+      "ordinal": 2,
+      "text": "- Verify before sharing documents, bank details or money.\n- Use [SAFE_NEXT_STEPS] to decide what to do next.\n- If the listing uses a shortened link, read [REGISTRATION_LINK] and check the destination.",
+      "flags": [],
+      "related": [
+        "safe_next_steps",
+        "personal_email",
+        "messaging_only",
+        "registration_link",
+        "model_limits"
+      ],
+      "tags": [
+        "verify",
+        "employer",
+        "domain",
+        "careers",
+        "interview"
+      ]
+    },
+    {
+      "id": "verify_employer#limits",
+      "doc_id": "verify_employer",
+      "title": "How to verify an employer and a listing",
+      "heading": "Limits",
+      "ordinal": 3,
+      "text": "Verification reduces risk but cannot eliminate it. InternShield does not verify employers\nand cannot guarantee that a role is safe; see [MODEL_LIMITS].",
+      "flags": [],
+      "related": [
+        "safe_next_steps",
+        "personal_email",
+        "messaging_only",
+        "registration_link",
+        "model_limits"
+      ],
+      "tags": [
+        "verify",
+        "employer",
+        "domain",
+        "careers",
+        "interview"
+      ]
+    }
+  ],
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "fusion_alpha": 0.45,
+  "chunk_count": 63
+}

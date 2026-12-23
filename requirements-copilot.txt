@@ -1,0 +1,8 @@
+# Optional Copilot extras: local Hugging Face embeddings + local causal LLM.
+# Install after requirements.txt:
+#   pip install -r requirements.txt -r requirements-copilot.txt
+# Tested with torch 2.16.0, transformers 5.27.1, sentence-transformers 6.3.0 on CPU.
+# The base app runs without these (BM25 retrieval + extractive answers).
+torch>=2.2
+transformers>=4.44
+sentence-transformers>=3.0

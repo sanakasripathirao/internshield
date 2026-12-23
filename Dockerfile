@@ -7,12 +7,18 @@ WORKDIR /app
 
 RUN useradd --create-home --uid 10001 shield
 
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+# Set --build-arg INSTALL_COPILOT=1 to add torch/transformers/sentence-transformers
+# for dense retrieval and the optional local LLM. The default image stays light
+# and serves the Copilot with BM25 retrieval + extractive answers.
+ARG INSTALL_COPILOT=0
+COPY requirements.txt requirements-copilot.txt ./
+RUN pip install --no-cache-dir -r requirements.txt && \
+    if [ "$INSTALL_COPILOT" = "1" ]; then pip install --no-cache-dir -r requirements-copilot.txt; fi
 
 COPY app ./app
 COPY artifacts ./artifacts
-RUN mkdir -p data && chown -R shield:shield /app
+COPY data/copilot_corpus ./data/copilot_corpus
+RUN chown -R shield:shield /app
 USER shield
 
 EXPOSE 8000

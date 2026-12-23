@@ -66,6 +66,32 @@ class Settings:
     adzuna_app_key: str = field(default_factory=lambda: os.environ.get("ADZUNA_APP_KEY", ""))
     adzuna_country: str = field(default_factory=lambda: os.environ.get("ADZUNA_COUNTRY", "in"))
     adzuna_query: str = field(default_factory=lambda: os.environ.get("ADZUNA_QUERY", "internship"))
+    # --- Safety Copilot (RAG + optional local Hugging Face LLM) --------------
+    # The base install is BM25-only and extractive. Dense retrieval needs
+    # sentence-transformers/torch; local LLM planning+synthesis additionally
+    # needs transformers and is off by default so small hosts stay responsive.
+    copilot_dense: bool = field(
+        default_factory=lambda: os.environ.get("INTERNSHIELD_COPILOT_DENSE", "1") != "0"
+    )
+    copilot_embed_model: str = field(
+        default_factory=lambda: os.environ.get(
+            "INTERNSHIELD_COPILOT_EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2"
+        )
+    )
+    copilot_llm_enabled: bool = field(
+        default_factory=lambda: os.environ.get("INTERNSHIELD_COPILOT_LLM", "0") == "1"
+    )
+    copilot_model: str = field(
+        default_factory=lambda: os.environ.get(
+            "INTERNSHIELD_COPILOT_LLM_MODEL", "Qwen/Qwen2.5-1.5B-Instruct"
+        )
+    )
+    copilot_dtype: str = field(
+        default_factory=lambda: os.environ.get("INTERNSHIELD_COPILOT_LLM_DTYPE", "float32")
+    )
+    copilot_max_new_tokens: int = field(
+        default_factory=lambda: max(64, int(os.environ.get("INTERNSHIELD_COPILOT_MAX_NEW_TOKENS", "220")))
+    )
 
 
 settings = Settings()

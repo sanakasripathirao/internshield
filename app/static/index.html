@@ -7,7 +7,7 @@
 <meta name="description" content="Live internship listings from employer job boards, scored for recruitment-scam indicators by an explainable ML model.">
 <meta name="theme-color" content="#0b0d0c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d0c'/%3E%3Cpath d='M32 14 50 21v13c0 10-8 16-18 18-10-2-18-8-18-18V21z' fill='none' stroke='%23e7b86a' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/static/styles.css?v=2026-12-11b">
+<link rel="stylesheet" href="/static/styles.css?v=2026-12-24b">
 </head>
 <body>
 
@@ -38,6 +38,36 @@
 
   <section class="stats" id="statsRow" aria-label="Live totals"></section>
   <section class="sources" id="sourceChips" aria-label="API source status"></section>
+
+  <section class="panel copilot" id="copilotPanel" aria-label="Safety Copilot">
+    <div class="panel-head">
+      <h2>Ask the Safety Copilot</h2>
+      <span class="mono" id="copilotMode">loading</span>
+    </div>
+    <div class="copilot-grid">
+      <div>
+        <p class="faint" style="font-size:12px;margin-bottom:12px">A tool-using agent: it runs the detector, retrieves guidance from a curated safety handbook with hybrid BM25 + embedding search, and synthesises a cited answer. The local LLM is optional — without it, answers are extractive. Nothing you type here is stored.</p>
+        <div class="field">
+          <label for="copilotQuestion">Your question</label>
+          <input id="copilotQuestion" type="text" maxlength="1000" placeholder="e.g. They want a registration fee before the interview. What should I do?">
+        </div>
+        <div class="field">
+          <label for="copilotText">Recruiter message or listing (optional)</label>
+          <textarea id="copilotText" class="short" placeholder="Paste the recruiter's message or job description…"></textarea>
+        </div>
+        <div class="manual-actions">
+          <button class="btn primary" id="copilotBtn" type="button">Ask Copilot</button>
+          <button class="btn" id="copilotSampleBtn" type="button">Load a sample message</button>
+        </div>
+        <p class="faint" id="copilotSampleNote" style="font-size:11px;margin-top:8px;display:none">This is a hand-written test input, not a live listing.</p>
+        <p class="faint" id="copilotStatus" style="font-size:11px;margin-top:8px"></p>
+        <div class="err" id="copilotErr"></div>
+      </div>
+      <div class="result copilot-result open" id="copilotResult">
+        <p class="faint" style="font-size:12px">The answer, cited handbook sources, risk assessment and agent trace will appear here.</p>
+      </div>
+    </div>
+  </section>
 
   <div class="grid">
     <div class="stack">
@@ -134,7 +164,7 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="/static/app.js?v=2026-12-11b"></script>
+<script src="/static/app.js?v=2026-12-24b"></script>
 </body>
 </html>
 

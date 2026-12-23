@@ -16,6 +16,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from .config import settings
+from .copilot import build_copilot
 from .db import Database, utcnow
 from .ingest import Ingestor
 from .ml.detect import Detector
@@ -28,6 +29,8 @@ STATIC = Path(__file__).resolve().parent / "static"
 db = Database(settings.db_path)
 detector = Detector(settings.artifacts_dir)
 ingestor = Ingestor(db, detector, settings)
+copilot = build_copilot(detector, settings)
+_copilot_lock = asyncio.Lock()
 _background: set[asyncio.Task] = set()
 
 
@@ -183,6 +186,67 @@ async def manual_sync():
     ingestor.last_manual = now
     _track(ingestor.sync("manual"))
     return {"status": "started", "time": utcnow()}
+
+
+@app.get("/api/copilot/status")
+async def copilot_status():
+    return {"copilot": copilot.status(), "time": utcnow()}
+
+
+class CopilotIn(BaseModel):
+    question: str = Field(..., min_length=3, max_length=1000)
+    text: str | None = Field(None, max_length=20000)
+    listing_id: int | None = Field(None, ge=1)
+
+
+@app.post("/api/copilot")
+async def copilot_ask(payload: CopilotIn):
+    """Ask the Safety Copilot about a pasted message or a live listing.
+
+    Neither the question nor the pasted text is stored by this endpoint.
+    CPU-heavy retrieval and an optional local LLM run in a worker thread,
+    serialized so one model instance never serves two generations at once.
+    """
+    question = payload.question.strip()
+    if len(question) < 3:
+        raise HTTPException(422, "Ask a question with at least 3 characters.")
+    text = (payload.text or "").strip()
+    if text and payload.listing_id is not None:
+        raise HTTPException(422, "Provide text or listing_id, not both.")
+    if text and len(text) < 20:
+        raise HTTPException(422, "Paste at least 20 characters of the listing or message.")
+
+    title = None
+    company = None
+    source = "question"
+    listing_text: str | None = None
+    if payload.listing_id is not None:
+        row = db.get_listing(payload.listing_id)
+        if not row:
+            raise HTTPException(404, "Listing not found")
+        listing_text = row["description"]
+        title = row.get("title")
+        company = row.get("company")
+        source = f"listing:{payload.listing_id}"
+    elif text:
+        listing_text = text
+        source = "text"
+
+    async with _copilot_lock:
+        try:
+            result = await asyncio.to_thread(
+                copilot.run,
+                question,
+                text=listing_text,
+                listing_title=title,
+                listing_company=company,
+                source=source,
+            )
+        except ValueError as exc:
+            raise HTTPException(422, str(exc)) from exc
+        except Exception as exc:  # noqa: BLE001 - never leak internals
+            raise HTTPException(500, f"Copilot failed ({type(exc).__name__}).") from exc
+    return result
 
 
 class AnalyzeIn(BaseModel):
