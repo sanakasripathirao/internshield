@@ -192,7 +192,8 @@ copied as fake citations.
 - **Fusion:** `score = 0.45 * bm25_norm + 0.55 * dense_cos`, where `bm25_norm` is the query's
   BM25 score divided by its maximum. If `torch` / `sentence-transformers` are not installed,
   or the committed index is missing or stale for the corpus hash, retrieval degrades to pure
-  BM25 and `/api/copilot/status` reports the mode and reason.
+  BM25; `/api/copilot/status` reports the active mode and, after a failed load attempt, the
+  dense error reason.
 - Rebuild the index artifacts after editing the corpus:
 
 ```bash
